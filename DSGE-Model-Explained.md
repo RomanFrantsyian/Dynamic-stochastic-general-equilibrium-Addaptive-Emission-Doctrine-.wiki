@@ -1,50 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><!-- obsidian --><h1 data-heading="DSGE Model: A Complete Explanation for Non-Economists">DSGE Model: A Complete Explanation for Non-Economists</h1>
-<blockquote>
-<p><strong>Who this page is for:</strong> You don't need a PhD in economics to understand what follows. Every formula is introduced slowly, in plain language, before the math. If you've ever wondered <em>why</em> your wages didn't keep up with the economy's growth, this model exists to answer that question rigorously.</p>
-</blockquote>
-<hr>
-<h2 data-heading="Table of Contents">Table of Contents</h2>
-<ol>
-<li><a href="#1-what-is-a-dsge-model" data-href="#1-what-is-a-dsge-model" class="internal-link">What is a DSGE Model?</a></li>
-<li><a href="#2-the-big-picture" data-href="#2-the-big-picture" class="internal-link">The Big Picture: What This Model is Trying to Show</a></li>
-<li><a href="#3-the-state-variables" data-href="#3-the-state-variables" class="internal-link">The State Variables: What the Model Tracks</a></li>
-<li><a href="#4-the-parameters-the-models-settings" data-href="#4-the-parameters-the-models-settings" class="internal-link">The Parameters: The Model's Settings</a></li>
-<li><a href="#5-equation-1--the-is-curve-how-people-spend" data-href="#5-equation-1--the-is-curve-how-people-spend" class="internal-link">Equation 1 — The IS Curve (How People Spend)</a></li>
-<li><a href="#6-equation-2--the-nkpc-new-keynesian-phillips-curve" data-href="#6-equation-2--the-nkpc-new-keynesian-phillips-curve" class="internal-link">Equation 2 — The NKPC (How Prices Change)</a></li>
-<li><a href="#7-equation-3--the-taylor-rule" data-href="#7-equation-3--the-taylor-rule" class="internal-link">Equation 3 — The Taylor Rule (How Central Banks Set Interest Rates)</a></li>
-<li><a href="#8-equation-4--the-cantillon-wedge" data-href="#8-equation-4--the-cantillon-wedge" class="internal-link">Equation 4 — The Cantillon Wedge (The Hidden Tax)</a></li>
-<li><a href="#9-equation-5--labour-share-dynamics" data-href="#9-equation-5--labour-share-dynamics" class="internal-link">Equation 5 — Labour Share Dynamics</a></li>
-<li><a href="#10-equation-6--debt-deflation-fishers-trap" data-href="#10-equation-6--debt-deflation-fishers-trap" class="internal-link">Equation 6 — Debt-Deflation (Fisher's Trap)</a></li>
-<li><a href="#11-the-shock-processes" data-href="#11-the-shock-processes" class="internal-link">The Shock Processes: Random Events in the Economy</a></li>
-<li><a href="#12-the-aed-master-formula" data-href="#12-the-aed-master-formula" class="internal-link">The AED Master Formula: A New Monetary Rule</a></li>
-<li><a href="#13-the-state-space-form" data-href="#13-the-state-space-form" class="internal-link">The State-Space Form: How the Machine Runs</a></li>
-<li><a href="#14-impulse-response-functions" data-href="#14-impulse-response-functions" class="internal-link">Impulse Response Functions: Poking the Economy</a></li>
-<li><a href="#15-variance-decomposition" data-href="#15-variance-decomposition" class="internal-link">Variance Decomposition: What Actually Causes What</a></li>
-<li><a href="#16-bootstrap-confidence-bands" data-href="#16-bootstrap-confidence-bands" class="internal-link">Bootstrap Confidence Bands: Acknowledging Uncertainty</a></li>
-<li><a href="#17-the-nkpc-slope-κ-the-critical-derived-parameter" data-href="#17-the-nkpc-slope-κ-the-critical-derived-parameter" class="internal-link">The NKPC Slope κ: The Critical Derived Parameter</a></li>
-<li><a href="#18-aed-vs-standard-policy" data-href="#18-aed-vs-standard-policy" class="internal-link">AED vs. Standard Policy: A Side-by-Side Comparison</a></li>
-<li><a href="#19-why-this-model-matters" data-href="#19-why-this-model-matters" class="internal-link">Why This Model Matters: The Intuition Behind the Math</a></li>
-<li><a href="#20-calibration-where-the-numbers-come-from" data-href="#20-calibration-where-the-numbers-come-from" class="internal-link">Calibration: Where the Numbers Come From</a></li>
-<li><a href="#21-glossary" data-href="#21-glossary" class="internal-link">Glossary</a></li>
-</ol>
-<hr>
-<h2 data-heading="1. What is a DSGE Model?">1. What is a DSGE Model?</h2>
-<p><strong>DSGE</strong> stands for <strong>Dynamic Stochastic General Equilibrium</strong>. Let's break that down word by word, because each word is doing real work:</p>
-
-Word | Plain English Meaning
--- | --
-Dynamic | The model moves through time — what happens today affects tomorrow
-Stochastic | Random shocks (surprises) hit the economy — oil crises, pandemics, tech breakthroughs
-General | The whole economy is modelled simultaneously — not just one market
-Equilibrium | All markets are assumed to clear — supply meets demand at every moment
-
-
-<hr>
-<p><em>This wiki page documents the DSGE model in <code>dsge_aed_model.py</code>, which is based on the paper "Monetary Emission as Financial Extraction: The Adaptive Emission Doctrine." The New Keynesian core follows Smets &#x26; Wouters (2007); the AED extensions are novel contributions of that work.</em></p><!--EndFragment-->
-</body>
-</html># DSGE Model: A Complete Explanation for Non-Economists
+# DSGE Model: A Complete Explanation for Non-Economists
 
 > **Who this page is for:** You don't need a PhD in economics to understand what follows. Every formula is introduced slowly, in plain language, before the math. If you've ever wondered *why* your wages didn't keep up with the economy's growth, this model exists to answer that question rigorously.
 
@@ -52,27 +6,27 @@ Equilibrium | All markets are assumed to clear — supply meets demand at every 
 
 ## Table of Contents
 
-1. [[What is a DSGE Model?](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#1-what-is-a-dsge-model)](#1-what-is-a-dsge-model)
-2. [[The Big Picture: What This Model is Trying to Show](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#2-the-big-picture)](#2-the-big-picture)
-3. [[The State Variables: What the Model Tracks](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#3-the-state-variables)](#3-the-state-variables)
-4. [[The Parameters: The Model's Settings](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#4-the-parameters-the-models-settings)](#4-the-parameters-the-models-settings)
-5. [[Equation 1 — The IS Curve (How People Spend)](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#5-equation-1--the-is-curve-how-people-spend)](#5-equation-1--the-is-curve-how-people-spend)
-6. [[Equation 2 — The NKPC (How Prices Change)](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#6-equation-2--the-nkpc-new-keynesian-phillips-curve)](#6-equation-2--the-nkpc-new-keynesian-phillips-curve)
-7. [[Equation 3 — The Taylor Rule (How Central Banks Set Interest Rates)](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#7-equation-3--the-taylor-rule)](#7-equation-3--the-taylor-rule)
-8. [[Equation 4 — The Cantillon Wedge (The Hidden Tax)](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#8-equation-4--the-cantillon-wedge)](#8-equation-4--the-cantillon-wedge)
-9. [[Equation 5 — Labour Share Dynamics](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#9-equation-5--labour-share-dynamics)](#9-equation-5--labour-share-dynamics)
-10. [[Equation 6 — Debt-Deflation (Fisher's Trap)](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#10-equation-6--debt-deflation-fishers-trap)](#10-equation-6--debt-deflation-fishers-trap)
-11. [[The Shock Processes: Random Events in the Economy](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#11-the-shock-processes)](#11-the-shock-processes)
-12. [[The AED Master Formula: A New Monetary Rule](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#12-the-aed-master-formula)](#12-the-aed-master-formula)
-13. [[The State-Space Form: How the Machine Runs](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#13-the-state-space-form)](#13-the-state-space-form)
-14. [[Impulse Response Functions: Poking the Economy](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#14-impulse-response-functions)](#14-impulse-response-functions)
-15. [[Variance Decomposition: What Actually Causes What](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#15-variance-decomposition)](#15-variance-decomposition)
-16. [[Bootstrap Confidence Bands: Acknowledging Uncertainty](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#16-bootstrap-confidence-bands)](#16-bootstrap-confidence-bands)
-17. [[The NKPC Slope κ: The Critical Derived Parameter](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#17-the-nkpc-slope-%CE%BA-the-critical-derived-parameter)](#17-the-nkpc-slope-κ-the-critical-derived-parameter)
-18. [[AED vs. Standard Policy: A Side-by-Side Comparison](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#18-aed-vs-standard-policy)](#18-aed-vs-standard-policy)
-19. [[Why This Model Matters: The Intuition Behind the Math](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#19-why-this-model-matters)](#19-why-this-model-matters)
-20. [[Calibration: Where the Numbers Come From](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#20-calibration-where-the-numbers-come-from)](#20-calibration-where-the-numbers-come-from)
-21. [[Glossary](https://github.com/RomanFrantsyian/Dynamic-stochastic-general-equilibrium-Addaptive-Emission-Doctrine-/wiki/DSGE%E2%80%90Model%E2%80%90Explained/_edit#21-glossary)](#21-glossary)
+1. [What is a DSGE Model?](#1-what-is-a-dsge-model)
+2. [The Big Picture: What This Model is Trying to Show](#2-the-big-picture)
+3. [The State Variables: What the Model Tracks](#3-the-state-variables)
+4. [The Parameters: The Model's Settings](#4-the-parameters-the-models-settings)
+5. [Equation 1 — The IS Curve (How People Spend)](#5-equation-1--the-is-curve-how-people-spend)
+6. [Equation 2 — The NKPC (How Prices Change)](#6-equation-2--the-nkpc-new-keynesian-phillips-curve)
+7. [Equation 3 — The Taylor Rule (How Central Banks Set Interest Rates)](#7-equation-3--the-taylor-rule)
+8. [Equation 4 — The Cantillon Wedge (The Hidden Tax)](#8-equation-4--the-cantillon-wedge)
+9. [Equation 5 — Labour Share Dynamics](#9-equation-5--labour-share-dynamics)
+10. [Equation 6 — Debt-Deflation (Fisher's Trap)](#10-equation-6--debt-deflation-fishers-trap)
+11. [The Shock Processes: Random Events in the Economy](#11-the-shock-processes)
+12. [The AED Master Formula: A New Monetary Rule](#12-the-aed-master-formula)
+13. [The State-Space Form: How the Machine Runs](#13-the-state-space-form)
+14. [Impulse Response Functions: Poking the Economy](#14-impulse-response-functions)
+15. [Variance Decomposition: What Actually Causes What](#15-variance-decomposition)
+16. [Bootstrap Confidence Bands: Acknowledging Uncertainty](#16-bootstrap-confidence-bands)
+17. [The NKPC Slope κ: The Critical Derived Parameter](#17-the-nkpc-slope-κ-the-critical-derived-parameter)
+18. [AED vs. Standard Policy: A Side-by-Side Comparison](#18-aed-vs-standard-policy)
+19. [Why This Model Matters: The Intuition Behind the Math](#19-why-this-model-matters)
+20. [Calibration: Where the Numbers Come From](#20-calibration-where-the-numbers-come-from)
+21. [Glossary](#21-glossary)
 
 ---
 
@@ -668,3 +622,5 @@ Under AED, steps 2, 4, 5, 6, and 7 all work differently, producing the opposite 
 ---
 
 *This wiki page documents the DSGE model in `dsge_aed_model.py`, which is based on the paper "Monetary Emission as Financial Extraction: The Adaptive Emission Doctrine." The New Keynesian core follows Smets & Wouters (2007); the AED extensions are novel contributions of that work.*
+
+
